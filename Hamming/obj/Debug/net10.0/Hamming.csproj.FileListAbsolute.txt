@@ -1,0 +1,14 @@
+C:\Users\Javas\RiderProjects\Hamming\Hamming\bin\Debug\net10.0\Hamming.exe
+C:\Users\Javas\RiderProjects\Hamming\Hamming\bin\Debug\net10.0\Hamming.deps.json
+C:\Users\Javas\RiderProjects\Hamming\Hamming\bin\Debug\net10.0\Hamming.runtimeconfig.json
+C:\Users\Javas\RiderProjects\Hamming\Hamming\bin\Debug\net10.0\Hamming.dll
+C:\Users\Javas\RiderProjects\Hamming\Hamming\bin\Debug\net10.0\Hamming.pdb
+C:\Users\Javas\RiderProjects\Hamming\Hamming\obj\Debug\net10.0\Hamming.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Javas\RiderProjects\Hamming\Hamming\obj\Debug\net10.0\Hamming.AssemblyInfoInputs.cache
+C:\Users\Javas\RiderProjects\Hamming\Hamming\obj\Debug\net10.0\Hamming.AssemblyInfo.cs
+C:\Users\Javas\RiderProjects\Hamming\Hamming\obj\Debug\net10.0\Hamming.csproj.CoreCompileInputs.cache
+C:\Users\Javas\RiderProjects\Hamming\Hamming\obj\Debug\net10.0\Hamming.dll
+C:\Users\Javas\RiderProjects\Hamming\Hamming\obj\Debug\net10.0\refint\Hamming.dll
+C:\Users\Javas\RiderProjects\Hamming\Hamming\obj\Debug\net10.0\Hamming.pdb
+C:\Users\Javas\RiderProjects\Hamming\Hamming\obj\Debug\net10.0\Hamming.genruntimeconfig.cache
+C:\Users\Javas\RiderProjects\Hamming\Hamming\obj\Debug\net10.0\ref\Hamming.dll
